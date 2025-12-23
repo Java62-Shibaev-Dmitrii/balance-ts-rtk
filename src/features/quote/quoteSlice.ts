@@ -4,7 +4,7 @@ const quoteSlice = createSlice({
     name: "quote",
     initialState: 'Winter is coming...',
     reducers: {
-        putQuote: (state, action) => action.payload,
+        putQuote: (_state, action) => action.payload,
     }
 })
 
